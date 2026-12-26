@@ -107,7 +107,7 @@ If the PostgreSQL database is temporarily offline or locked the exact millisecon
 ## 6. Advanced Features Implemented
 *   **Structured Logging (`structlog`):** Outputs application logs in a machine-readable JSON format, enabling seamless integration with monitoring platforms like Datadog or ELK stacks.
 *   **Rate Limiting (`slowapi`):** Protects authentication endpoints (`/signup`, `/login`) and webhook receivers by enforcing strict IP-based request limits (e.g., 10 requests per minute) to mitigate brute-force and DDoS attacks.
-*   **Cursor Pagination:** Implemented `skip` and `limit` parameters on all `GET` routes. This ensures that querying thousands of diagnostic tests or bookings does not result in memory exhaustion on the server or browser.
+*   **Offset Pagination:** Implemented `skip` and `limit` parameters on all `GET` routes. This ensures that querying thousands of diagnostic tests or bookings does not result in memory exhaustion on the server or browser.
 
 ---
 
