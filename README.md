@@ -36,7 +36,7 @@ The application is fully containerized and orchestrated via Docker Compose, brid
 *   ✅ **Unit & Integration Tests**: Comprehensive `pytest` suite mapping directly to the 6 core requirements.
 *   ✅ **Structured Logging**: Implemented via `structlog` to output machine-readable JSON logs for advanced monitoring.
 *   ✅ **Rate Limiting**: Integrated `slowapi` to protect authentication and webhook routes from DDoS or brute-force attacks (e.g., 10 requests/minute).
-*   ✅ **Pagination**: Cursor-based pagination (`skip`, `limit`) applied to all list-based `GET` endpoints to prevent memory exhaustion on large database reads.
+*   ✅ **Pagination**: Offset-based pagination (`skip`, `limit`) applied to all list-based `GET` endpoints to prevent memory exhaustion on large database reads.
 
 ---
 
